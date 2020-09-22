@@ -1,1 +1,5 @@
-Welcome to the RaZor wiki!
+# Welcome to RaZor's wiki!
+
+Here I will create pages to allow everyone to fully make use of RaZor. There problably will be long periods of time without any new content, but I'll catch up whenever I make a big step that's worth explaining/using.
+
+In the meantime, feel free to tinker as much as you want!
